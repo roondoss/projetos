@@ -10,12 +10,12 @@
     --font00: 'Oswald', sans-serif;
     --font01: 'Mulish', sans-serif; 
     --font02: 'Sriracha', cursive;
-    --cor0: #D5D9E5;
-    --cor1: #979EAC;
-    --cor2: #606062;
-    --cor3: #2973b8;
-    --cor4: #1D428A;
-    --cor5: #10234A;
+    --cor0: #B6BCC0;
+    --cor1: #D4B68D;
+    --cor2: #B87941;
+    --cor3: #7A4523;
+    --cor4: #3D2518;
+    --cor5: #14100E;
 }
 
 * {
@@ -74,8 +74,8 @@ header {
 }
 
 .navbar-light .navbar-toggler {
-    color: #0596d4 !important;
-    border-color: #0596d4 !important;
+    color: #3D2518 !important;
+    border-color: #3D2518 !important;
 }
 
 /*______________________________________________________________________________________________________*/
@@ -85,7 +85,7 @@ nav {
 }
 nav a {
     text-decoration: none;
-    color: #0596d4 !important;
+    color: #3D2518 !important;
     font-family: var(--font1);
     font-weight: bold;
     transition-duration: 1s;
@@ -133,7 +133,7 @@ nav a:hover {
 }
 
 #btnCabecalho {
-    background-color: #0596d4;
+    background-color: #14100E;
     width: 100px;
     border-radius: 500px;
     -webkit-border-radius: 500px;
@@ -144,9 +144,9 @@ nav a:hover {
 }
 
 #btnCabecalho:hover {
-    background-color: white;
-    color: #0596d4;
-    border: 4px solid #0596d4;
+    background-color: #B87941;
+    color: #3D2518;
+    border: 4px solid #D4B68D;
 }
 
 /*______________________________________________________________________________________________________*/
@@ -174,7 +174,7 @@ nav a:hover {
 
 #projetos h1 {
     font-size: 2em;
-    color: #0596d4;
+    color: #3D2518;
     font-weight: bold;
     padding: 50px;
 }
@@ -194,7 +194,7 @@ nav a:hover {
 }
 
 #projetos a:hover {
-    color: #0596d4;
+    color: #3D2518;
     font-weight: bold;
 }
 
@@ -206,7 +206,7 @@ nav a:hover {
 
 #outrosProjetos h1 {
     font-size: 2em;
-    color: #0596d4;
+    color: #3D2518;
     font-weight: bold;
     padding: 50px;
 }
@@ -226,7 +226,7 @@ nav a:hover {
 }
 
 #outrosProjetos a:hover {
-    color: #0596d4;
+    color: #3D2518;
     font-weight: bold;
 }
 
@@ -238,7 +238,7 @@ nav a:hover {
 
 #clientes h1 {
     font-size: 2em;
-    color: #0596d4;
+    color: #3D2518;
     font-weight: bold;
     padding: 50px;
 }
@@ -258,7 +258,7 @@ nav a:hover {
 }
 
 #clientes a:hover {
-    color: #0596d4;
+    color: #3D2518;
     font-weight: bold;
 }
 
@@ -271,7 +271,7 @@ nav a:hover {
     background-size: cover;
     text-align: center;
     font-size: 2em;
-    color: #0596d4;
+    color: #3D2518;
     font-weight: bold;
     padding-top: 50px;
 }
@@ -279,7 +279,7 @@ nav a:hover {
 #historiaTexto1 p {
     text-align: justify;
     font-size: .5em;
-    color: #10234A;
+    color: #14100E;
 }
 
 #historiaTexto2 {
@@ -289,14 +289,14 @@ nav a:hover {
     background-size: cover;
     text-align: center;
     font-size: 2em;
-    color: #0596d4;
+    color: #3D2518;
     font-weight: bold;
 }
 
 #historiaTexto2 p {
     text-align: justify;
     font-size: .5em;
-    color: #10234A;
+    color: #14100E;
 }
 
 #historiaImagem {
@@ -319,7 +319,7 @@ nav a:hover {
 #galeriaTexto {
     text-align: center;
     font-size: 2em;
-    color: #0596d4;
+    color: #3D2518;
     font-weight: bold;
     padding: 50px;
 }
@@ -339,24 +339,24 @@ nav a:hover {
 
 .gradiente {
     background: linear-gradient(
-        90deg,rgba(255,215,1.0) 0,
-              rgba(230,184,0,1.0) 3%,
-              rgba(179,143,0,1.0) 28%,
-              rgba(128,116,90,1.0) 50%,
-              rgba(102,102,102,1.0) 76%,
-              rgba(61,61,61,1.0) 97%,
-              rgb(0, 0, 0) 100%);
+        90deg,rgba(182, 188, 192, 1) 0,
+              rgba(212, 182, 141, 1) 3%,
+              rgba(110, 116, 121, 1) 28%,
+              rgba(184, 121, 65, 1) 50%,
+              rgba(122, 69, 35, 1) 76%,
+              rgba(61, 37, 24, 1) 97%,
+              rgba(20, 16, 14, 1) 100%);
 }
 
 .gradiente2 {
     background: linear-gradient(
-        90deg,rgb(0, 0, 0) 0,
-              rgba(61,61,61,1) 3%,
-              rgba(102,102,102,1) 28%,
-              rgba(128,116,90,1) 50%,
-              rgba(179,143,0,1) 76%,
-              rgba(230,184,0,1) 97%,
-              rgba(255,215,1) 100%);
+        90deg,rgba(20, 16, 14, 1) 0,
+              rgba(61, 37, 24, 1) 3%,
+              rgba(122, 69, 35, 1) 28%,
+              rgba(184, 121, 65, 1) 50%,
+              rgba(110, 116, 121, 1) 76%,
+              rgba(212, 182, 141, 1) 97%,
+              rgba(182, 188, 192, 1) 100%);
 
 }
 
